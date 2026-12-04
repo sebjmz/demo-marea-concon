@@ -1,0 +1,179 @@
+{
+  "mode": "ecommerce",
+  "demoBadge": true,
+  "demoUrl": "https://www.sebastianjimenez.cl/#demos",
+  "demoBadgeText": "Demo en vivo · así se vería una web de este rubro. Quiero una para mi negocio →",
+  "contact": {
+    "whatsapp": "56951134778",
+    "address": "Av. Borgoño, sector Concón (demo, sin número)",
+    "hours": "Lunes a domingo de 09:00 a 16:00"
+  },
+  "deliveryZones": [
+    {
+      "name": "Retiro en tienda",
+      "cost": 0
+    },
+    {
+      "name": "Reñaca / Jardín del Mar",
+      "cost": 2500
+    },
+    {
+      "name": "Viña del Mar",
+      "cost": 3500
+    },
+    {
+      "name": "Concón / Mantagua",
+      "cost": 4000
+    }
+  ],
+  "brand": {
+    "name": "Marea Brunch Concón",
+    "tagline": "Brunch · Café de especialidad · Concón",
+    "city": "Concón"
+  },
+  "seo": {
+    "title": "Marea Brunch Concón | Brunch y café con vista al mar",
+    "description": "Brunch de temporada, café de especialidad y pastelería. Pedido por WhatsApp con retiro o despacho en Concón, Reñaca y Viña."
+  },
+  "theme": {
+    "primary": "#1c3d4a",
+    "accent": "#d4896a",
+    "background": "#f7f4ef",
+    "text": "#1c3d4a"
+  },
+  "announcements": [
+    "BRUNCH TODOS LOS DÍAS DE 9:00 A 16:00",
+    "PEDIDO POR WHATSAPP CON HORA DE RETIRO",
+    "DESPACHO EN CONCÓN, REÑACA Y VIÑA"
+  ],
+  "hero": {
+    "kicker": "Concón · a pasos de la costa",
+    "title": "El brunch de fin de semana, cualquier día.",
+    "subtitle": "Huevos, masas de la casa y café recién molido. Pides por la web, eliges retiro o despacho, y el pedido llega listo al WhatsApp del local.",
+    "image": "https://images.unsplash.com/photo-1504754524776-8f4f37790774?auto=format&fit=crop&w=1600&q=80",
+    "ctaPrimary": "Armar mi pedido"
+  },
+  "trustBadges": [
+    {
+      "title": "Pedido por WhatsApp",
+      "desc": "Confirmas horario y cambios altiro"
+    },
+    {
+      "title": "Retiro o despacho",
+      "desc": "Zona de Concón, Reñaca y Viña"
+    },
+    {
+      "title": "Café de especialidad",
+      "desc": "Molido al momento"
+    },
+    {
+      "title": "Masas de la casa",
+      "desc": "Horneadas cada mañana"
+    }
+  ],
+  "catalogTitle": "Carta brunch",
+  "liveStatus": "Cocina abierta · se confirma horario por WhatsApp",
+  "products": [
+    {
+      "id": 1,
+      "category": "Brunch",
+      "name": "Huevos benedictinos",
+      "unit": "2 huevos · pan brioche · palta",
+      "price": 11900,
+      "badge": "Más pedido",
+      "img": "https://images.unsplash.com/photo-1608039755401-742074f0548d?auto=format&fit=crop&w=800&q=80",
+      "desc": "Salsa holandesa de la casa y palta hass."
+    },
+    {
+      "id": 2,
+      "category": "Brunch",
+      "name": "Tostada de palta y poché",
+      "unit": "Pan de masa madre",
+      "price": 8900,
+      "badge": "",
+      "img": "https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=crop&w=800&q=80",
+      "desc": "Palta, huevo poché, semillas y limón."
+    },
+    {
+      "id": 3,
+      "category": "Brunch",
+      "name": "Pancakes de ricotta",
+      "unit": "Stack de 3 · frutos rojos",
+      "price": 9900,
+      "badge": "",
+      "img": "https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?auto=format&fit=crop&w=800&q=80",
+      "desc": "Miel de ulmo y mantequilla."
+    },
+    {
+      "id": 4,
+      "category": "Café",
+      "name": "Flat white",
+      "unit": "Doble shot · leche texturizada",
+      "price": 4200,
+      "badge": "",
+      "img": "https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=800&q=80",
+      "desc": "Tueste medio, notas a cacao."
+    },
+    {
+      "id": 5,
+      "category": "Café",
+      "name": "Cold brew",
+      "unit": "Vaso 350 ml",
+      "price": 4500,
+      "badge": "",
+      "img": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=800&q=80",
+      "desc": "12 horas de extracción en frío."
+    },
+    {
+      "id": 6,
+      "category": "Pastelería",
+      "name": "Medialuna de mantequilla",
+      "unit": "Unidad",
+      "price": 2200,
+      "badge": "Horneada hoy",
+      "img": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=800&q=80",
+      "desc": "Masa de hojaldre, dorada al horno."
+    }
+  ],
+  "upsells": [
+    {
+      "id": 81,
+      "name": "Jugo exprimido del día",
+      "price": 3500,
+      "img": "https://images.unsplash.com/photo-1600271886742-f049cd851b38?auto=format&fit=crop&w=200&q=80"
+    },
+    {
+      "id": 82,
+      "name": "Brownie de chocolate",
+      "price": 3200,
+      "img": "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=200&q=80"
+    }
+  ],
+  "b2b": {
+    "navLabel": "Empresas",
+    "kicker": "Oficinas y eventos",
+    "title": "Desayunos armados para el equipo.",
+    "description": "Bandejas de brunch y café para oficinas en Concón y Reñaca. Pedido mínimo y horario se confirman por WhatsApp.",
+    "image": "https://images.unsplash.com/photo-1495214783159-3503fd1b572d?auto=format&fit=crop&w=1200&q=80",
+    "items": [
+      {
+        "title": "Bandeja brunch 6 personas",
+        "desc": "Huevos, tostadas, frutas y medialunas."
+      },
+      {
+        "title": "Café para la oficina",
+        "desc": "Termo o packs de vaso, con leche y alternativas."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "¿Puedo elegir hora de retiro?",
+      "a": "Sí. Al llegar el pedido por WhatsApp te confirmamos el horario más cercano."
+    },
+    {
+      "q": "¿Despachan a Reñaca?",
+      "a": "Sí, con el costo de zona que se suma en el carrito."
+    }
+  ]
+}
